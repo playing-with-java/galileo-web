@@ -1,8 +1,8 @@
 # Galileo Web
 
-Frontend en [Angular](https://angular.dev/) 22 para administrar productos y usuarios de la API REST de Galileo.
+Frontend en [Angular](https://angular.dev/) 22 con [Tailwind CSS](https://tailwindcss.com/) 4 para administrar productos y usuarios de la API REST de Galileo.
 
-Incluye autenticación JWT, listados paginados, formularios de alta/edición y un interceptor mock para desarrollo local sin backend.
+Incluye autenticación JWT, listados paginados, formularios de alta/edición y un interceptor mock para desarrollo local sin backend. Los estilos se aplican con utilidades de Tailwind en plantillas y componentes.
 
 ## Requisitos
 
@@ -71,6 +71,15 @@ La documentación de los endpoints está en [api-rest.md](./api-rest.md).
 | `npm run format` | Formateo con Prettier |
 | `npm run format:check` | Verificación de formato |
 
+## Estilos (Tailwind CSS)
+
+El proyecto usa **Tailwind CSS v4** integrado con PostCSS:
+
+- Configuración global en `src/styles.css` (`@import 'tailwindcss'`, tema y tokens de marca).
+- Plugin PostCSS en `.postcssrc.json` (`@tailwindcss/postcss`).
+
+No hace falta configuración adicional para usar clases de Tailwind en los componentes Angular.
+
 ## Estructura del proyecto
 
 ```
@@ -95,3 +104,4 @@ ng generate --help
 
 - [Angular CLI](https://angular.dev/tools/cli)
 - [Documentación de Angular](https://angular.dev/)
+- [Documentación de Tailwind CSS](https://tailwindcss.com/docs)

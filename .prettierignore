@@ -1,0 +1,5 @@
+api-rest.md
+.github/prompts/*.prompt.md
+node_modules
+dist
+coverage
